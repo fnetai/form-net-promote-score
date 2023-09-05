@@ -1,0 +1,10 @@
+name: form-net-promote-score
+bundleName: FLOWNET_FORM_NET_PROMOTE_SCORE
+features:
+  form: true
+dependencies:
+  - path: dist/two
+    package: "@flownet/form-node-core"
+    version: ^0.1
+  - package: "@mui/material"
+    version: ^5
