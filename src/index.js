@@ -1,7 +1,7 @@
 "use strict";
 
 import React from 'react';
-import Base from "@flownet/form-node-core/dist/zero";
+import Layout from "@flownet/react-layout-asya";
 
 import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
@@ -17,7 +17,7 @@ export default (props) => {
   const [inputStep] = React.useState(props.input?.step || 10);
   
   return (
-    <Base {...props}>
+    <Layout {...props}>
       
         <Slider
           marks
@@ -31,6 +31,6 @@ export default (props) => {
           <Typography>Not likely at all</Typography>
           <Typography>Extremely likely</Typography>
         </Box>
-    </Base>
+    </Layout>
   );
 }
