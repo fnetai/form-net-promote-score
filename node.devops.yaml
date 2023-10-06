@@ -4,10 +4,10 @@ targets:
     deploy:
       params:
         name: "@flownet/form-net-promote-score"
-        version: 0.2.3
+        version: 0.2.4
     build:
-      id: 833d21fc-e0b6-4243-bcda-32ed613a8973
-      ts: 1695315848298
+      id: PNjH0OA7K1kZ4LUQVCdVVblS
+      ts: 1696559482754
   - name: gitlab
     deploy:
       params:
@@ -15,5 +15,5 @@ targets:
         branch: staging
     enabled: true
     build:
-      id: 833d21fc-e0b6-4243-bcda-32ed613a8973
-      ts: 1695315858366
+      id: PNjH0OA7K1kZ4LUQVCdVVblS
+      ts: 1696559491226
