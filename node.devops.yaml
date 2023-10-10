@@ -1,19 +1,11 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        name: "@flownet/form-net-promote-score"
-        version: 0.2.4
-    build:
-      id: PNjH0OA7K1kZ4LUQVCdVVblS
-      ts: 1696559482754
-  - name: gitlab
-    deploy:
-      params:
-        name: form-net-promote-score
-        branch: staging
+    params:
+      name: "@flownet/form-net-promote-score"
+      version: 0.2.5
+  - name: gcs
     enabled: true
-    build:
-      id: PNjH0OA7K1kZ4LUQVCdVVblS
-      ts: 1696559491226
+    params:
+      name: "@flownet/form-net-promote-score"
+      version: 0.2.5
