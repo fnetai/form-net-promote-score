@@ -1,4 +1,7 @@
 name: form-net-promote-score
 
-npm::name: "@flownet/form-net-promote-score"
+npm::name: "@fnet/form-net-promote-score"
 s::repo.url: https://gitlab.com/fnetai/form-net-promote-score.git
+
+features:
+  cli: false

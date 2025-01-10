@@ -1,15 +1,20 @@
-# @flownet/form-net-promote-score
+# @fnet/form-net-promote-score
 
-The @flownet/form-net-promote-score project is a **React-based application** designed to create an interactive scoring system interface. The primary focus of this application is to enhance user interaction by providing a slider which the end-user can manipulate to reflect their scoring preference.
+## Introduction
 
-## Description of Functionality
+The `@fnet/form-net-promote-score` component is a simple, user-friendly React component focused on providing a visual representation and interaction mechanism for users to express opinions in a percentage format. Its primary purpose is to allow users to indicate their likelihood or inclination towards a particular option or statement using a slider interface.
 
-The application uses several key components from the Material UI library, including Slider, Typography, and Box components, along with a custom Layout component, to create an interactive user interface.
+## How It Works
 
-The main element in this project is a **slider**. The slider has a default value of 50 (midway) and steps of 10 (though these can be overwritten through the properties passed into the component). The slider is marked along the way, interprets different values as percentages, and has an active label display to give instant feedback and improve the user's interaction.
+This component integrates into your existing React application seamlessly. It uses a slider to capture user input with steps and allows for customizable start values. As users adjust the slider, the percentage value they select is displayed clearly above the slider for instant feedback. 
 
-Besides, the application presents **text descriptions** at both ends of the slider to give context to the extremities of the user’s scoring selection. This is implemented through the elements "Not likely at all" and "Extremely likely", which serve as visual references for the end-user when they wish to score an item.
+## Key Features
 
-The slider and texts are encapsulated in the Layout container provided by the `@flownet/react-layout-asya` package, giving a well-structured look to the scoring system.
+- **Interactive Slider:** Users can quickly and easily set preferences or opinions in percentage form.
+- **Default Value and Step Control:** Pre-set starting point and incremental steps can be tailored as per the requirement.
+- **End Labels:** Clearly marked labels indicate the extent of the scale, ranging from "Not likely at all" to "Extremely likely".
+- **Visual Feedback:** Displays the selected percentage value above the slider to keep users informed about their choice.
 
-In terms of its overall purpose, the main functionality of this React component is to provide a scoring system, which could be used to **gauge user sentiment** or **gather user feedback** in a visually engaging manner with real-time adjustments and feedback.
+## Conclusion
+
+The `@fnet/form-net-promote-score` component offers a straightforward and useful tool for collecting user preference data in a visually engaging manner. Designed for ease of use, it lends itself well to applications that require user input on scales, such as feedback forms or surveys, without complicating the user experience.
