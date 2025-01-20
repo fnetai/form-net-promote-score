@@ -5,3 +5,6 @@ s::repo.url: https://gitlab.com/fnetai/form-net-promote-score.git
 
 features:
   cli: false
+  app: false
+
+  t::dev::app: true
