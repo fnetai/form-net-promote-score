@@ -1,20 +1,29 @@
 # @fnet/form-net-promote-score
 
-## Introduction
+The Flownet form for a question that is answered with a number on a scale.
 
-The `@fnet/form-net-promote-score` component is a simple, user-friendly React component focused on providing a visual representation and interaction mechanism for users to express opinions in a percentage format. Its primary purpose is to allow users to indicate their likelihood or inclination towards a particular option or statement using a slider interface.
+```yaml
+- score:
+    form: npm:@fnet/form-net-promote-score
+    props:
+      title: How likely are you to recommend us to a friend?
+      input: { required: true }
+    result: score            # a number from 0 to 10
 
-## How It Works
+- coffee:
+    form: npm:@fnet/form-net-promote-score
+    props:
+      title: How was the coffee?
+      input: { min: 1, max: 5, labels: { low: Not good, high: Very good } }
+    result: coffee           # a number from 1 to 5
+```
 
-This component integrates into your existing React application seamlessly. It uses a slider to capture user input with steps and allows for customizable start values. As users adjust the slider, the percentage value they select is displayed clearly above the slider for instant feedback. 
+As it comes it is the Net Promoter Score question: 0 to 10, from "Not likely at all" to
+"Extremely likely". `min`, `max`, `step` and `labels` make it any opinion scale.
 
-## Key Features
+- Each number is as wide as a finger needs; on a phone the row wraps into two.
+- At a desk: a digit picks (1 then 0 picks 10), arrows move, Enter sends.
+- The answer is the number, as the result of the step.
 
-- **Interactive Slider:** Users can quickly and easily set preferences or opinions in percentage form.
-- **Default Value and Step Control:** Pre-set starting point and incremental steps can be tailored as per the requirement.
-- **End Labels:** Clearly marked labels indicate the extent of the scale, ranging from "Not likely at all" to "Extremely likely".
-- **Visual Feedback:** Displays the selected percentage value above the slider to keep users informed about their choice.
-
-## Conclusion
-
-The `@fnet/form-net-promote-score` component offers a straightforward and useful tool for collecting user preference data in a visually engaging manner. Designed for ease of use, it lends itself well to applications that require user input on scales, such as feedback forms or surveys, without complicating the user experience.
+The reference:
+[.justai/expert/reference/form-net-promote-score.md](https://github.com/fnetai/form-net-promote-score/blob/main/.justai/expert/reference/form-net-promote-score.md).
