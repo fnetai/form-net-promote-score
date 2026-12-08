@@ -4,6 +4,7 @@ npm::name: "@fnet/form-net-promote-score"
 s::repo.url: https://github.com/fnetai/form-net-promote-score.git
 
 features:
+  s::runtime.type: bun
   cli: false
   app: false
 
